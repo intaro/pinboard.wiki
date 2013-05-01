@@ -1,0 +1,36 @@
+Intaro Pinboard has a few settings.
+
+## Database settings
+
+    db:
+        host: localhost
+        name: pinba
+        user: user
+        pass: password
+
+In section `db` you must define database connection settings. Pinboard connects to the same database as Pinba.
+
+## Logging
+
+Pinboard can keep a log of slow and heavy requests which displays in sections "Request time" and "Memory peak usage" for each monitoring site.
+
+    logging:
+        # in seconds
+        long_request_time:
+            global: 0.5
+            "supersite1.com": 0.8
+            "superfastsite2.com": 0.3
+        # max memory usage in kB
+        heavy_request:
+            global: 10000
+            "coolsite.ru": 5000
+            "heavysite.ru": 30000
+
+Parameters `global` are used as default for all monitoring sites. For example above all requests with execution time more than 0.5 seconds and used memory more than 10000 kB will saved in log.
+
+For any site you can define personal settings by adding corresponding parameters in sections `long_request_time` and `heavy_request`.
+
+If no settings in section `logging` Pinboard uses following parameters:
+
+    long_request_time: 0.3
+    heavy_request: 4000
