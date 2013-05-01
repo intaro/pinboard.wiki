@@ -1,1 +1,3 @@
-Welcome to the pinboard wiki!
+* [Basics](Basics)
+* [Installation](Installation)
+* [Configuration](Configuration)
