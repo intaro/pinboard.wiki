@@ -15,7 +15,7 @@ Install dependency libraries throw composer:
 
 ## Define DB connection settings
 
-Create configurationg file and enter parameters of connection to Pinba database:
+Create configurating file and enter parameters of connection to Pinba database:
 
     $ cp config/parameters.yml.dist config/parameters.yml
     $ nano config/parameters.yml
