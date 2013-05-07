@@ -1,4 +1,4 @@
-Intaro Pinboard has a few settings.
+All settings are in `config/parameters.yml`.
 
 ## Database settings
 
