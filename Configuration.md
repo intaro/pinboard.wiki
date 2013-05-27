@@ -34,3 +34,14 @@ If no settings in section `logging` Pinboard uses following parameters:
 
     long_request_time: 0.3
     heavy_request: 4000
+
+## Pagination
+
+    pagination:
+        row_per_page: 50
+
+In section `pagination` you can define number of records per page in sections "Request time", "Memory peak usage" and "Error statuses". 
+
+If no settings in section `pagination` Pinboard uses following parameter:
+    
+    row_per_page: 50
