@@ -3,6 +3,22 @@ informative, for example when web application has one entry point.
 
 Here there are tips for configure of sending URL or route name instead of script name in `script_name` field.
 
+## Symfony2
+
+Add this code before kernel initialization in `web/app*.php`:
+
+    ...
+    require_once __DIR__.'/../app/AppKernel.php';
+    require_once __DIR__.'/../app/AppCache.php';
+    
+    //configure Pinba
+    if (function_exists('pinba_script_name_set')) {
+        pinba_script_name_set($_SERVER['REQUEST_URI']);
+    }
+    
+    $kernel = new AppKernel('prod', false);
+    ...
+
 ## symfony 1
 
 Add filter in `apps/#your_app#/config/filters.yml`:
