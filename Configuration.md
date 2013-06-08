@@ -45,3 +45,30 @@ In section `pagination` you can define number of records per page in sections "R
 If no settings in section `pagination` Pinboard uses following parameter:
     
     row_per_page: 50
+
+## Security
+
+In section "Security" you can define settings for user authentication and authorization.
+
+    secure:
+        enable: true
+        users:
+            username1:
+                password: my_sha512_password
+            username2:
+                password: my_sha512_password
+                hosts: '.*mysite.com'
+
+Parameter `enable` switch on/off the authentication and the authorization on site.
+
+In section `users` define who has the access to the site.
+
+In section `password` define user password, the encrypted algorithm is sha512 with 1000 iterations.
+
+In `hosts` define a regular expression which controls the access to hosts information. By default, the user has the access to all hosts.
+
+There is command which helps you to configure user access. It adds settings to `users` section. 
+
+    ./console add-user username password [hosts]
+
+For details see chapter [Security](wiki/Security).
