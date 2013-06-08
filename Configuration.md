@@ -46,6 +46,14 @@ If no settings in section `pagination` Pinboard uses following parameter:
     
     row_per_page: 50
 
+## Data cleaning
+
+    records_lifetime: P1M
+
+You can define how long Pinboard will save hosts statistic. Default period is a one month. Period defines in ISO8601 format (see [ISO8601 on Wikipedia](http://en.wikipedia.org/wiki/Iso8601#Durations)).
+
+Old data cleaning occurs when you run a command `./console aggregate` on crontab.
+
 ## Security
 
 In section "Security" you can define settings for user authentication and authorization.
