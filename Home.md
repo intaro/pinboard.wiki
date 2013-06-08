@@ -1,4 +1,5 @@
 * [Basics](wiki/Basics)
 * [Installation](wiki/Installation)
 * [Configuration](wiki/Configuration)
+* [Security](wiki/Security)
 * [Configure sending of readable script names in Pinba](wiki/Configure-sending-of-readable-script-names-in-Pinba)
