@@ -1,3 +1,9 @@
+Intaro Pinboard requires:
+
+* PHP 5.3.3 or later
+* APC Cache
+* MySQL with [Pinba plugin](http://pinba.org)
+
 ## Download application:
 
     $ git clone https://github.com/intaro/pinboard.git
