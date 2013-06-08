@@ -1,0 +1,15 @@
+Pinboard allows to enable or disable authentication for users. If authentication turned off users can visit any pages in Pinboard. If authentication turned on users must pass authentication by entering username and password throw [HTTP Basic authentication](http://en.wikipedia.org/wiki/Basic_access_authentication). 
+
+Parameters of authentication and authorization are in section `secure` of `config/parameters.yml`. For details see section Security in [Configuration](wiki/Configuration).
+
+## Adding new user
+
+There is command which helps you to configure user access. It adds settings to `users` section. 
+
+    ./console add-user username password [hosts]
+
+`username` - username of user
+
+`password ` - password of user in plain. Command writes in `parameters.yml` password encrypted in sha512
+
+`[hosts]` - optional parameter. You can specify any valid regular expression which will controll access to hosts information. If you need to use the `\` in expression, it must be escaped, for example: `.*back\\slash`
