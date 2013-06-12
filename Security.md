@@ -1,6 +1,6 @@
 Pinboard allows to enable or disable authentication for users. If authentication turned off users can visit any pages in Pinboard. If authentication turned on users must pass authentication by entering username and password throw [HTTP Basic authentication](http://en.wikipedia.org/wiki/Basic_access_authentication). 
 
-Parameters of authentication and authorization are in section `secure` of `config/parameters.yml`. For details see section Security in [Configuration](Configuration).
+Section `secure` in file `config/parameters.yml` contains parameters of authentication and authorization. For details see section Security in [Configuration](Configuration).
 
 ## Adding new user
 
