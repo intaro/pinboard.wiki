@@ -6,7 +6,7 @@ Intaro Pinboard requires:
 
 ## Download application:
 
-    $ git clone https://github.com/intaro/pinboard.git
+    $ git clone git://github.com/intaro/pinboard.git
     $ cd ./pinboard
 
 ## Download composer
@@ -64,8 +64,7 @@ Example for nginx + php-fpm:
             fastcgi_pass unix:/tmp/php-fpm.sock;
             include fastcgi_params;
             fastcgi_param  SCRIPT_FILENAME $document_root/index.php;
-            #uncomment when running via https
-            #fastcgi_param HTTPS on;
+            fastcgi_param HTTPS $https if_not_empty;
         }
 
         location ~ /\.(ht|svn|git) {
