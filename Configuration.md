@@ -71,6 +71,6 @@ Parameter `enable` switch on/off the authentication and the authorization on sit
 
 In section `users` define who has the access to the site.
 
-In section `password` define user password, the encrypted algorithm is sha512 with 1000 iterations.
+In `password` need to define user password, the encrypted algorithm is sha512 with 5000 iterations and encode to base64 the password hash.
 
 In `hosts` define a regular expression which controls the access to hosts information. By default, the user has the access to all hosts.
