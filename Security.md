@@ -10,6 +10,6 @@ There is command which helps you to configure user access. It adds settings to `
 
 `username` - username of user
 
-`password ` - password of user in plain. Command writes in `parameters.yml` password encrypted in sha512
+In `password` need to define user password, the encrypted algorithm is sha512 with 5000 iterations and encode to base64 the password hash.
 
 `[hosts]` - optional parameter. You can specify any valid regular expression which will controll access to hosts information. If you need to use the `\` in expression, it must be escaped, for example: `.*back\\slash`
