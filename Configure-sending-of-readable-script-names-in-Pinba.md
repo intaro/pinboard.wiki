@@ -33,7 +33,9 @@ Create filter file `pinbaInitFilter.class.php` in `apps/#your_app#/lib/filter/` 
       public function execute($filterChain)
       {
         if (function_exists('pinba_script_name_set')) {
-          pinba_script_name_set($this->getContext()->getRouting()->getCurrentRouteName());
+           $request=$this->getContext()->getRequest();
+           $uri=$request->getUri();
+           pinba_script_name_set($uri);
         }
 
         // Execute next filter
