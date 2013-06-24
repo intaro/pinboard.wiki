@@ -65,7 +65,7 @@ In section "Security" you can define settings for user authentication and author
                 password: my_sha512_password
             username2:
                 password: my_sha512_password
-                hosts: '.*mysite\.com'
+                hosts: 'mysite\.com$'
 
 Parameter `enable` switch on/off the authentication and the authorization on site.
 
