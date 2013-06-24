@@ -5,8 +5,8 @@ Pinboard can send e-mail messages for pages with HTTP status code 5xx.
         sender: noreply@example.com
         global_email: my_email@example.com
         list:
-            - { hosts: '.*example\.com', email: [admin@example.com, my_email@example.com] }
-            - { hosts: '.*forum\.example\.(com|org)', email: moderator@example.com }
+            - { hosts: 'example\.com$', email: [admin@example.com, my_email@example.com] }
+            - { hosts: 'forum\.example\.(com|org)$', email: moderator@example.com }
 
 If section `notification` is not specified, notification will not be sent.
 
