@@ -2,9 +2,9 @@
 
 ### Request
 
-    http://{pinboardHost.com}/server/{serverName}/{hostName}/overview.json
+    http://{pinboard}/server/{serverName}/{hostName}/overview.json
 
-`{pinboardHost.com}` - your Intaro Pinboard URL-address
+`{pinboard}` - your Intaro Pinboard URL-address
 
 `{serverName}` - site whose information you want to receive
 
@@ -73,16 +73,14 @@
 	
 `req` - data of request time and memory peak usage
 
-`created_at` - time requests to server
+`created_at` - date of report point
    
 `req_time_90`, `req_time_95`, `req_time_99`, `req_time_100` - maximum execution time of 90%, 95%, 99%, 100% of the "fastest" requests
    
 `mem_peak_usage_90`, `mem_peak_usage_95`, `mem_peak_usage_99`, `mem_peak_usage_100` - memory usage 90%, 95%, 99%, 100% of the "fastest" requests
 
-`req_per_seq` - data of requests per sec
-   
-`req_per_sec` - count of requests per sec
+`req_per_sec` - report about requests frequency (requests per sec)
 
-`statuses` - data of error statuses
+`statuses` - report about error statuses
 
 `success` - flag request is successful
