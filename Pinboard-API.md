@@ -4,9 +4,9 @@
 
     http://{pinboardHost.com}/server/{serverName}/{hostName}/overview.json
 
-`{pinboardHost.com}` - your pinboard address
+`{pinboardHost.com}` - your Intaro Pinboard URL-address
 
-`{serverName}` - server whose information you want to receive
+`{serverName}` - site whose information you want to receive
 
 `{hostName}` - host whose information you want to receive (default - "all" - information about all hosts on this server)
 
