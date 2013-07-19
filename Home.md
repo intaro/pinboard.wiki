@@ -3,3 +3,4 @@
 * [Configuration](wiki/Configuration)
 * [Security](wiki/Security)
 * [Configure sending of readable script names in Pinba](wiki/Configure-sending-of-readable-script-names-in-Pinba)
+* [Pinboard API](wiki/Pinboard-API)
