@@ -75,7 +75,7 @@ In `password` need to define user password, the encrypted algorithm is sha512 wi
 
 In `hosts` define a regular expression which controls the access to hosts information. By default, the user has the access to all hosts.
 
-Use special console command for user adding. Details in [Security](wiki/Security).
+Use special console command for user adding. Details in [Security](Security).
 
 ## Email notifications
 
