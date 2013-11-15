@@ -79,11 +79,13 @@ Use special console command for user adding. Details in [Security](Security).
 
 ## Email notifications
 
-
 Pinboard can send e-mail messages for pages with HTTP status code 5xx.
 
     notification:
         enable: true
+        ignore:
+            - (foo|otp)\.example\.com$
+            - second-example\.ru$
         sender: noreply@example.com
         global_email: my_email@example.com
         list:
@@ -93,6 +95,8 @@ Pinboard can send e-mail messages for pages with HTTP status code 5xx.
 If section `notification` is not specified, notification will not be sent.
 
 Parameter `enable` switch on and off notification sending.
+
+In section `ignore` you can specify a list of sites which are ignored when sending a notifications. If a site matches any specified regular expression, notification will not be sent.
 
 Parameter `sender` - this email address will be used as the sender of notifications.
 
