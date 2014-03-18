@@ -4,6 +4,7 @@ All settings are in `config/parameters.yml`.
 
     db:
         host: localhost
+        port: 3306
         name: pinba
         user: user
         pass: password
