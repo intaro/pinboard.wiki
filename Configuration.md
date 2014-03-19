@@ -84,7 +84,9 @@ Use special console command for user adding. Details in [Security](Security).
 
 ## Email notifications
 
-Pinboard can send e-mail messages for pages with HTTP status code 5xx.
+Pinboard can send e-mail messages for:
+* pages with HTTP status code 5xx
+* detection of a drawdown of indicators
 
     notification:
         enable: true
@@ -93,9 +95,19 @@ Pinboard can send e-mail messages for pages with HTTP status code 5xx.
             - second-example\.ru$
         sender: noreply@example.com
         global_email: my_email@example.com
+        border:
+            req_time:
+                global: 1.5
+                somesite.com: 2
         list:
-            - { hosts: 'example\.com$', email: [admin@example.com, my_email@example.com] }
-            - { hosts: 'forum\.example\.(com|org)$', email: moderator@example.com }
+            -
+                hosts: example\.com$
+                email:
+                    - admin@example.com
+                    - elseemail@example.com
+            -
+                hosts: forum\.example\.com$
+                email: moderator@example.com
 
 If section `notification` is not specified, notification will not be sent.
 
@@ -105,9 +117,11 @@ In section `ignore` you can specify a list of sites which are ignored when sendi
 
 Parameter `sender` - this email address will be used as the sender of notifications.
 
-Parameter `global_email` defines email for all error status messages. If the parameter is not specified, will use only emails listed below.
+Parameter `global_email` defines email for all messages. If the parameter is not specified, will use only emails listed below.
 
 In section `list` you can list the correspondence between the sites and email. If the error occurs at a site that equal to regexp expression `hosts`, notification will be sent to `email`. You can define multiple emails for one site.
+
+Parameter `border` defines settings for detecting of the drawdown of indicators. Now Intaro Pinboard monitors 2 indicators: max time of the 90% and 95% fastest requests. Settings for this indicators defines in section `req_time`. Subsection `global` defines the general border value for all sites. For any site you can define personal settings by adding corresponding parameter. If one of indicator exceeds border value Intaro Pinboard will send notification message. If indicator back to stable state Intaro Pinboard will send second notification message.
 
 ## Sending transport
 
