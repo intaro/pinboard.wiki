@@ -87,27 +87,28 @@ Use special console command for user adding. Details in [Security](Security).
 Pinboard can send e-mail messages for:
 * pages with HTTP status code 5xx
 * detection of a drawdown of indicators
-
-    notification:
-        enable: true
-        ignore:
-            - (foo|otp)\.example\.com$
-            - second-example\.ru$
-        sender: noreply@example.com
-        global_email: my_email@example.com
-        border:
-            req_time:
-                global: 1.5
-                somesite.com: 2
-        list:
-            -
-                hosts: example\.com$
-                email:
-                    - admin@example.com
-                    - elseemail@example.com
-            -
-                hosts: forum\.example\.com$
-                email: moderator@example.com
+```yml
+notification:
+    enable: true
+    ignore:
+        - (foo|otp)\.example\.com$
+        - second-example\.ru$
+    sender: noreply@example.com
+    global_email: my_email@example.com
+    border:
+        req_time:
+            global: 1.5
+            somesite.com: 2
+    list:
+        -
+            hosts: example\.com$
+            email:
+                - admin@example.com
+                - elseemail@example.com
+        -
+            hosts: forum\.example\.com$
+            email: moderator@example.com
+```
 
 If section `notification` is not specified, notification will not be sent.
 
