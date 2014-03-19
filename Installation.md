@@ -28,12 +28,14 @@ Create configurating file and enter parameters of connection to Pinba database:
 
 ## Initialize app
 
-Run command:
+Run commands:
 
     $ ./console migrations:migrate
     $ ./console register-crontab
 
-Command will create additional tables and will define crontab task. Command ask you for a period of crontab task running. **Important!** You must set period equal `pinba_stats_history` setting of Pinba. For example `pinba_stats_history` equal 900 (seconds). Correspondently you must enter 15 (minutes).
+Command will create additional tables and will define crontab task. Command ask you for a period of crontab task running. **Important!** You must set period equal `pinba_stats_history` setting of Pinba. For example `pinba_stats_history` equal 900 (seconds). Correspondently you must enter 15 (minutes). 
+
+After running of the commands you must set parameter `aggregation_period` in `config/parameters.yml` in the same value that you enter above in ISO8601 format. For example for 15 minutes `aggregation_period` will be equal `PT15M`.
 
 ## Make Pinboard visible from web
 
