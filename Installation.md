@@ -30,7 +30,8 @@ Create configurating file and enter parameters of connection to Pinba database:
 
 Run command:
 
-    $ ./console init
+    $ ./console migrations:migrate
+    $ ./console register-crontab
 
 Command will create additional tables and will define crontab task. Command ask you for a period of crontab task running. **Important!** You must set period equal `pinba_stats_history` setting of Pinba. For example `pinba_stats_history` equal 900 (seconds). Correspondently you must enter 15 (minutes).
 
