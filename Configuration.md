@@ -13,7 +13,7 @@ In section `db` you must define database connection settings. Pinboard connects 
 
 ## Logging
 
-Pinboard can keep a log of slow and heavy requests which displays in sections "Request time" and "Memory peak usage" for each monitoring site.
+Pinboard can keep a log of slow and heavy (for memory and CPU) requests which displays in sections "Request time", "Memory peak usage" and "CPU peak usage" for each monitoring site.
 
     logging:
         # in seconds
@@ -26,15 +26,19 @@ Pinboard can keep a log of slow and heavy requests which displays in sections "R
             global: 30000
             "coolsite.ru": 5000
             "heavysite.ru": 30000
+        heavy_cpu_request:
+            global: 1
+            "elseonesite.com": 5
 
-Parameters `global` are used as default for all monitoring sites. For example above all requests with execution time more than 1 second and used memory more than 30000 kB will saved in log.
+Parameters `global` are used as default for all monitoring sites. For example above all requests with execution time more than 1 second, which used memory more than 30000 kB and which used CPU more than 1 will saved in log.
 
-For any site you can define personal settings by adding corresponding parameters in sections `long_request_time` and `heavy_request`.
+For any site you can define personal settings by adding corresponding parameters in sections `long_request_time`, `heavy_request` and `heavy_cpu_request`.
 
 If no settings in section `logging` Pinboard uses following parameters:
 
     long_request_time: 1.0
     heavy_request: 30000
+    heavy_cpu_request: 1
 
 ## Pagination
 
