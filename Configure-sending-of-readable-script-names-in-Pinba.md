@@ -6,19 +6,31 @@ Here there are tips for configure of sending URL or route name instead of script
 ## Symfony2
 
 Add this code before kernel initialization in `web/app*.php`:
+```php
+...
+require_once __DIR__.'/../app/AppKernel.php';
+require_once __DIR__.'/../app/AppCache.php';
 
-    ...
-    require_once __DIR__.'/../app/AppKernel.php';
-    require_once __DIR__.'/../app/AppCache.php';
-    
-    //configure Pinba
-    if (function_exists('pinba_script_name_set')) {
-        pinba_script_name_set($_SERVER['REQUEST_URI']);
-    }
-    
-    $kernel = new AppKernel('prod', false);
-    ...
+//configure Pinba
+if (function_exists('pinba_script_name_set')) {
+    pinba_script_name_set($_SERVER['REQUEST_URI']);
+}
 
+$kernel = new AppKernel('prod', false);
+...
+```
+
+## Bitrix
+
+Add in `bitrix/php_interface/init.php` code:
+```php
+if (function_exists('pinba_script_name_set')) {
+  if (strpos($APPLICATION->GetCurPage(), 'urlrewrite.php') === false)
+      pinba_script_name_set($APPLICATION->GetCurPage(false));
+  else
+      pinba_script_name_set($_SERVER['REQUEST_URI']);
+}
+```
 ## symfony 1
 
 Add filter in `apps/#your_app#/config/filters.yml`:
@@ -46,14 +58,3 @@ Create filter file `pinbaInitFilter.class.php` in `apps/#your_app#/lib/filter/` 
 Clear cache:
 
     $ php symfony clear:cache --app=#your_app#
-
-## Bitrix
-
-Add in `bitrix/php_interface/init.php` code:
-
-    if (function_exists('pinba_script_name_set')) {
-      if (strpos($APPLICATION->GetCurPage(), 'urlrewrite.php') === false)
-        pinba_script_name_set($APPLICATION->GetCurPage(false));
-      else
-        pinba_script_name_set($_SERVER['REQUEST_URI']);
-    }
