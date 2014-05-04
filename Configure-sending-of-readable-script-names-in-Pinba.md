@@ -31,6 +31,9 @@ if (function_exists('pinba_script_name_set')) {
       pinba_script_name_set($_SERVER['REQUEST_URI']);
 }
 ```
+
+Advanced configuration example with timers initialization https://gist.github.com/muxx/9cc8b65a9105c8ba18a8
+
 ## symfony 1
 
 Add filter in `apps/#your_app#/config/filters.yml`:
