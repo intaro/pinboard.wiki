@@ -5,7 +5,7 @@ Here there are tips for configure of sending URL or route name instead of script
 
 ## Symfony2
 
-Add this code before kernel initialization in `web/app*.php`:
+If you want just correct `script_name` then add this code before kernel initialization in `web/app*.php`:
 ```php
 ...
 require_once __DIR__.'/../app/AppKernel.php';
