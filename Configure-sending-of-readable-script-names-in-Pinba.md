@@ -20,6 +20,8 @@ $kernel = new AppKernel('prod', false);
 ...
 ```
 
+There is [PinbaBundle](https://github.com/intaro/pinba-bundle) which corrects `script_name` and collects metrics for Doctrine, Twig and Memcache.
+
 ## Bitrix
 
 Add in `bitrix/php_interface/init.php` code:
