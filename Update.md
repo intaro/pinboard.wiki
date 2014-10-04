@@ -29,3 +29,5 @@ Update vendors
 Apply changes to database
 
     $ ./console migrations:migrate
+
+Add to `parameters.yml` the new options from `parameters.yml.dist`.
