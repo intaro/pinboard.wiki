@@ -11,6 +11,14 @@ All settings are in `config/parameters.yml`.
 
 In section `db` you must define database connection settings. Pinboard connects to the same database as Pinba.
 
+## URL settings
+
+    base_url: /
+    # or base_url: /pinboard/
+    # or base_url: http://your-pinboard-host.com/pinboard
+
+Define base URL for the static files (css, images, js).
+
 ## Logging
 
 Pinboard can keep a log of slow and heavy (for memory and CPU) requests which displays in sections "Request time", "Memory peak usage" and "CPU peak usage" for each monitoring site.
