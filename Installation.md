@@ -1,3 +1,5 @@
+Before Intaro Pinboard installation you should already be installed pinba. Pinba's creators recommend to install `devel` branch of pinba because it's more stable and actual.
+
 Intaro Pinboard requires:
 
 * PHP 5.3.3 or later
@@ -8,6 +10,7 @@ Intaro Pinboard requires:
 
     $ git clone git://github.com/intaro/pinboard.git
     $ cd ./pinboard
+    $ git checkout v1.4
 
 ## Download composer
 
@@ -15,16 +18,9 @@ Intaro Pinboard requires:
 
 ## Install dependencies
 
-Install dependency libraries throw composer:
+Install dependency libraries through composer (and enter the parameters of connection to Pinba database):
 
     $ php composer.phar install
-
-## Define DB connection settings
-
-Create configurating file and enter parameters of connection to Pinba database:
-
-    $ cp config/parameters.yml.dist config/parameters.yml
-    $ nano config/parameters.yml
 
 ## Initialize app
 
