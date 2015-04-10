@@ -1,4 +1,4 @@
-Before Pinboard installation you should already be installed [pinba][2]. Since the version `1.5` Intaro Pinboard requires Pinba `1.1` or higher.
+Before Pinboard installation you should already be installed Pinba. Since the version `1.5` Intaro Pinboard requires Pinba `1.1` or higher.
 
 Intaro Pinboard requires:
 
