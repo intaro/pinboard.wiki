@@ -1,4 +1,4 @@
-Before Intaro Pinboard installation you should already be installed pinba. Pinba's creators recommend to install `devel` branch of pinba because it's more stable and actual.
+Before Pinboard installation you should already be installed [pinba][2]. Since the version `1.5` Intaro Pinboard requires Pinba `1.1` or higher.
 
 Intaro Pinboard requires:
 
@@ -10,7 +10,7 @@ Intaro Pinboard requires:
 
     $ git clone git://github.com/intaro/pinboard.git
     $ cd ./pinboard
-    $ git checkout v1.4
+    $ git checkout v1.5
 
 ## Download composer
 
