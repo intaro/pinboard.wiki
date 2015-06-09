@@ -8,9 +8,7 @@ Intaro Pinboard requires:
 
 ## Download application:
 
-    $ git clone git://github.com/intaro/pinboard.git
-    $ cd ./pinboard
-    $ git checkout v1.5
+    $ git clone git://github.com/intaro/pinboard.git --branch=v1.5.2
 
 ## Download composer
 
